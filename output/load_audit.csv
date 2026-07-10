@@ -1,0 +1,13 @@
+file,table,source_rows,rows_inserted,rows_rejected,status,runtime_s,timestamp
+sectors.xlsx,sectors,92,92,0,OK,0.2044,2026-07-10T09:20:05
+companies.xlsx,companies,92,92,0,OK,0.0407,2026-07-10T09:20:05
+profitandloss.xlsx,profitandloss,1276,1073,203,WARNING,0.2435,2026-07-10T09:20:05
+balancesheet.xlsx,balancesheet,1312,1140,172,WARNING,0.2334,2026-07-10T09:20:05
+cashflow.xlsx,cashflow,1187,1056,131,WARNING,0.1484,2026-07-10T09:20:06
+analysis.xlsx,analysis,20,16,4,OK,0.0171,2026-07-10T09:20:06
+documents.xlsx,documents,1585,1457,128,OK,0.1203,2026-07-10T09:20:06
+prosandcons.xlsx,prosandcons,16,14,2,OK,0.0145,2026-07-10T09:20:06
+stock_prices.xlsx,stock_prices,5520,5520,0,OK,0.6629,2026-07-10T09:20:06
+market_cap.xlsx,market_cap,552,552,0,OK,0.0669,2026-07-10T09:20:06
+financial_ratios.xlsx,financial_ratios,1184,1041,143,WARNING,0.2543,2026-07-10T09:20:07
+peer_groups.xlsx,peer_groups,56,56,0,OK,0.0178,2026-07-10T09:20:07
